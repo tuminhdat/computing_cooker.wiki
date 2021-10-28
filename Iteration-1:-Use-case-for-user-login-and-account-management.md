@@ -1,6 +1,8 @@
-![](https://github.com/tuminhdat/computing_cooker/blob/b23aee082e5d76a1c0b4c335a934bae93a770890/src/main/resources/static/usecase.jpg)
+![](https://github.com/tuminhdat/computing_cooker/blob/49d33d4c2ca2dd53ed522d56097f0af3bc20968e/src/main/resources/static/usecase.jpg)
 
-The User have access to all the feature so, if this is the first time thy  have to go fist to register page and they have to full all the requirements information and there are an validations process to check the info and it will return an error if the there an mistake. 
+To use all the features of the program, the User has to have an account. If this is the first time user have to do register and they have to input correctly format of username and password in able for them to do register. A message will displace if the user input incorrectly format.
 
-After the register the page it will lead him to login page via typing the user name and passwords if the user don't have an account they will popup an error the account does not exist and if the user exist, so they will go to the view profile and can view all his information and can edits them..
+After finishing registering, the user will do login via typing the user name and password. An error message will display if the user inputs incorrectly and the user will need to input again.
+
+after user logins, the user can access the profile. user can edit their profile. Users also can do log out if they want to leave the website.
 
