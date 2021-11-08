@@ -57,6 +57,7 @@ Meeting Log
 - problem with hide filter searching when user tries to search for recipe's name to add into menu
 
 7/11
+- duration meeting: 1 hour
 **Marco:
 1) What did I do since the last time we met
 - finish recipe feature
