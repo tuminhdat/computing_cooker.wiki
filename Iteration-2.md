@@ -1,6 +1,7 @@
 In iteration 2, we will work on user create the post of recipes, the post menus that contains some recipes. Users can also comment on both recipe and menu.
 
 Meeting Log
+
 2/11
 - duration meeting: 1 hour 30 mins
 **Marco:
