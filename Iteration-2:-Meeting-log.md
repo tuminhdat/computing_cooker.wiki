@@ -73,5 +73,19 @@ Meeting Log
 3) What am I struggling with.
 - connect too many tables and get data from tables
 
-
-
+11/11
+- duration meeting: 1 hour
+**Marco:
+1) What did I do since the last time we met
+- edit view page for recipe feature
+2) What I am going to do before the next time we meet
+- make diagram: use case, state diagram, sequence diagram
+3) What am I struggling with.
+- cannot upload image and store it in database
+**David:
+1) What did I do since the last time we met
+- make use case diargam
+2) What I am going to do before the next time we meet
+- make state diagram, sequence diagram
+3) What am I struggling with.
+- cannot upload image and sotre it in database
