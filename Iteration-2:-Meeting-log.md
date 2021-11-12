@@ -2,7 +2,6 @@ Meeting Log
 
 2/11
 - duration meeting: 1 hour 30 mins
-
 **Marco:
 1) What did I do since the last time we met
 - set up schema for feature recipe
@@ -11,7 +10,6 @@ Meeting Log
 - create model, rowmapper, daoimpl
 3) What am I struggling with.
 - currently, we don't have any problem yet
-
 **David:
 1) What did I do since the last time we met
 - set up schema for feature menu
@@ -23,7 +21,6 @@ Meeting Log
 
 5/11
 - duration meeting: 1 hour
-
 **Marco:
 1) What did I do since the last time we met
 - merge into development branch
@@ -32,7 +29,6 @@ Meeting Log
 - start to work on feature: at least user can create 
 3) What am I struggling with.
 - currently, we don't have any problem yet
-
 **David:
 1) What did I do since the last time we met
 - merge into development branch
@@ -44,7 +40,6 @@ Meeting Log
 
 6/11
 - duration meeting: 2 hours
-
 **Marco:
 1) What did I do since the last time we met
 - finished create, view, delete, edit for recipe
@@ -52,7 +47,6 @@ Meeting Log
 - edit view page to make it consistent with another page
 3) What am I struggling with.
 - currently, we don't have any problem yet
-
 **David:
 1) What did I do since the last time we met
 - finish create menu and add recipe into menu
@@ -63,7 +57,6 @@ Meeting Log
 
 7/11
 - duration meeting: 1 hour
-
 **Marco:
 1) What did I do since the last time we met
 - finish recipe feature
@@ -72,7 +65,6 @@ Meeting Log
 - need to edit in user info display recipe
 3) What am I struggling with.
 - designing the display info of the recipe
-
 **David:
 1) What did I do since the last time we met
 - finished menu feature
@@ -80,3 +72,6 @@ Meeting Log
 - need to make some constraints for user input
 3) What am I struggling with.
 - connect too many tables and get data from tables
+
+
+
