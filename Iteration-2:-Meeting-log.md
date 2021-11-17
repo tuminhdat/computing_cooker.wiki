@@ -1,11 +1,10 @@
 Meeting Log
 
-2/11
-- duration meeting: 1 hour 30 mins
+2/11: duration meeting: 1 hour 30 mins
 **Marco:
-1) What did I do since the last time we met
-- set up schema for feature recipe
-- Marco: recipe feature
+1. What did I do since the last time we met
+- > set up schema for feature recipe
+> - Marco: recipe feature
 2) What I am going to do before the next time we meet
 - create model, rowmapper, daoimpl
 3) What am I struggling with.
