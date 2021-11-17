@@ -1,6 +1,7 @@
 Meeting Log
 
-2/11: duration meeting: 1 hour 30 mins
+2/11
+- duration meeting: 1 hour 30 mins
 **Marco:
 1. What did I do since the last time we met
 - set up schema for feature recipe
@@ -18,7 +19,8 @@ Meeting Log
 3) What am I struggling with.
 - currently, we don't have any problem yet
 
-5/11: duration meeting: 1 hour
+5/11:
+- duration meeting: 1 hour
 **Marco:
 1) What did I do since the last time we met
 - merge into development branch
@@ -36,7 +38,8 @@ Meeting Log
 3) What am I struggling with.
 - start to think about how to implement DAO, and controller, how can they connect to each other
 
-6/11: duration meeting: 2 hours
+6/11:
+- duration meeting: 2 hours
 **Marco:
 1) What did I do since the last time we met
 - finished create, view, delete, edit for recipe
@@ -52,7 +55,8 @@ Meeting Log
 3) What am I struggling with.
 - problem with hide filter searching when user tries to search for recipe's name to add into menu
 
-7/11: duration meeting: 1 hour
+7/11:
+- duration meeting: 1 hour
 **Marco:
 1) What did I do since the last time we met
 - finish recipe feature
@@ -69,7 +73,8 @@ Meeting Log
 3) What am I struggling with.
 - connect too many tables and get data from tables
 
-11/11: duration meeting: 1 hour
+11/11:
+- duration meeting: 1 hour
 **Marco:
 1) What did I do since the last time we met
 - edit view page for recipe feature
