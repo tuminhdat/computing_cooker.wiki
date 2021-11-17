@@ -6,7 +6,7 @@ Meeting Log
 > * set up schema for feature recipe
 > * Marco: recipe feature
 2) What I am going to do before the next time we meet
-- create model, rowmapper, daoimpl
+* > create model, rowmapper, daoimpl
 3) What am I struggling with.
 - currently, we don't have any problem yet
 **David:
