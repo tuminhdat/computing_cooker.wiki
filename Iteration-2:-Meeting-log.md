@@ -89,3 +89,36 @@ Meeting Log
 - make state diagram, sequence diagram
 3) What am I struggling with.
 - cannot upload image and sotre it in database
+
+14/11:
+- duration meeting: 30 mins
+**Marco:
+1) What did I do since the last time we met
+- finished usecase diagram
+2) What I am going to do before the next time we meet
+- make diagram: state diagram, sequence diagram
+3) What am I struggling with.
+- make state diagram 
+**David:
+1) What did I do since the last time we met
+- finished sequence diagram
+2) What I am going to do before the next time we meet
+- make state diagram
+3) What am I struggling with.
+- make state diagram 
+
+17/11:
+- duration meeting: 30 mins
+**Marco:
+1) What did I do since the last time we met
+- finished state diagram
+2) What I am going to do before the next time we meet
+- start to work on iteration 3
+3) What am I struggling with.
+
+**David:
+1) What did I do since the last time we met
+- finished state diagram
+2) What I am going to do before the next time we meet
+- start to work on iteration 3
+3) What am I struggling with.
