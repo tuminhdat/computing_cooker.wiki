@@ -1,5 +1,4 @@
 **Use case:** Recipe management
-
 **Primary actor:** User
 **Goal in context:** to let users create recipe details.
 Preconditions: user has to login to use all features and it will allow the user to create the menus
