@@ -14,3 +14,28 @@ Channel to actor: Through web page interface
 Secondary actors: currently don’t have
 Channels to secondary actors: currently don’t have
 Open issues:
+
+Use case: Comment management
+Primary actor: User
+Goal in context: to let users make comments in the recipe or in the menu
+Preconditions: user has to login to use all features and it will allow the user to make a comment
+Trigger: in the view recipe or menu page, there is a section for comment. User needs to input text in the comment and click submit
+Scenario:
+User goes to a recipe view page
+At the end of the page, user will see a box that allow user to input a comment
+After user input a comment, user will need to click submit to update the page
+To edit the comment, user will see a button that call edit but only the user who created that comment can see the button
+After clicking edit, it will redirect user to another page which user can edit comment
+After edit, user will click the button submit to update the comment
+To delete a comment, there is a button next to edit which allows user to edit the comment
+Exceptions:
+Owner of the post delete comment inside the view recipe or menu page
+Priority: must be implemented
+When available: Third iteration
+Frequency of use: Many times per day
+Channel to actor: through web page interface
+Secondary actors: currently don’t have
+Channels to secondary actors: currently don’t have
+Open issues:
+What if the user does not login and they still want to make a comment?
+
