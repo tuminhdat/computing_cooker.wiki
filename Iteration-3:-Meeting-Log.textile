@@ -1,13 +1,22 @@
 22/11
 duration meeting: 1 hour 30 mins
 - Marco:
-What did I do since the last time we met
-set up schema for feature recipe
-Marco: recipe feature
-What I am going to do before the next time we meet
-create model, rowmapper, daoimpl
-What am I struggling with.
-currently, we don't have any problem yet **David:
+What did I do since the last time we met?
+- set up schema for feature comment
+- Marco: comment feature
+What I am going to do before the next time we meet?
+- create model, rowmapper, daoimpl
+What am I struggling with?
+- currently, don't have any problems yet
+
+- David:
+What did I do since the last time we met?
+- start to implement the logic of searching
+What I am going to do before the next time we meet?
+- finished with searching
+What am I struggling with?
+- currently, don't have any problems yet
+
 25/11
 
 28/11
