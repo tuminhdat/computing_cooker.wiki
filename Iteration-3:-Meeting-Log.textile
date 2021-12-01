@@ -1,4 +1,4 @@
-22/11
+22/11 (1 hour)
 duration meeting: 1 hour 30 mins
 - Marco:
 What did I do since the last time we met?
@@ -17,8 +17,52 @@ What I am going to do before the next time we meet?
 What am I struggling with?
 - currently, don't have any problems yet
 
-25/11
+25/11 (1 hour)
+- Marco:
+What did I do since the last time we met?
+- finished all set get database of the comment
+What I am going to do before the next time we meet?
+- need to implement comment on view page recipe or menu
+What am I struggling with?
+- passed data around and sometimes, I lost data and controller cannot receive anything
 
-28/11
+- David:
+What did I do since the last time we met?
+- complete partial work for iteration 2. doing constraints for menu
+What I am going to do before the next time we meet?
+- finished working on iteration 2
+What am I struggling with?
+- currently, there are something that need to change and they are so tiny and i often missed it and it took me awhile to fix it
 
-30/11
+28/11 (1 hour)
+- Marco:
+What did I do since the last time we met?
+- finished with implementing comment
+What I am going to do before the next time we meet?
+- make some constrain for comment
+What am I struggling with?
+
+- David:
+What did I do since the last time we met?
+- finished with implementing searching
+What I am going to do before the next time we meet?
+- modify view page to make it look nicer
+What am I struggling with?
+- the front end makes me confused because I cannot design the way I want
+
+30/11 (6 hours)
+- Marco:
+What did I do since the last time we met?
+- modify view page for Recipe, navbar and finish with comment and start on making MVC test case, doing diagram
+What I am going to do before the next time we meet?
+- working on view page
+What am I struggling with?
+- view page is so tricky to modify. i cant implement mvc test with database
+
+- David:
+What did I do since the last time we met?
+- doing unit test, doing diagram
+What I am going to do before the next time we meet?
+- finished all remaining working
+What am I struggling with?
+- i cant make mvc test to run with database
