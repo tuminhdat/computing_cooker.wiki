@@ -32,7 +32,7 @@ What did I do since the last time we met?
 What I am going to do before the next time we meet?
 - finished working on iteration 2
 What am I struggling with?
-- currently, there are something that need to change and they are so tiny and i often missed it and it took me awhile to fix it
+- currently, there is something that needs to change and they are so tiny and I often missed it and it took me a while to fix it
 
 28/11 (1 hour)
 - Marco:
@@ -57,7 +57,7 @@ What did I do since the last time we met?
 What I am going to do before the next time we meet?
 - working on view page
 What am I struggling with?
-- view page is so tricky to modify. i cant implement mvc test with database
+- view page is so tricky to modify. I cant implement MVC test with database
 
 - David:
 What did I do since the last time we met?
@@ -65,4 +65,19 @@ What did I do since the last time we met?
 What I am going to do before the next time we meet?
 - finished all remaining working
 What am I struggling with?
-- i cant make mvc test to run with database
+- I cant make MVC test run with database
+
+1/12 (4 hours)
+- Marco:
+What did I do since the last time we met?
+- finished editing all features and edit the diagram
+What I am going to do before the next time we meet?
+What am I struggling with?
+- MVC testing give me an error because it didn't test properly
+
+- David:
+What did I do since the last time we met?
+- finished creating JUnit test and BlackBox testing
+What I am going to do before the next time we meet?
+What am I struggling with?
+- I still can't make MVC test to run with the database
